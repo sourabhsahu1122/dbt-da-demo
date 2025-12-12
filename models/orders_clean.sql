@@ -22,5 +22,5 @@ SELECT
     item_id,
     qty,
     price,
-    upper(currency) as currency
+    CASE WHEN upper(currency)='USD' THEN 'INR'END as currency
 from orders_raw
